@@ -1,0 +1,94 @@
+@import "./spending.css";
+@import "./accounts.css";
+.progress i {
+  height: 100%;
+  background: #69ae8d;
+  display: block;
+  border-radius: 4px;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: var(--surface-radius);
+  background: white;
+  box-shadow: var(--surface-shadow);
+  overflow: hidden;
+}
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 21px 23px 0;
+  gap: 12px;
+}
+.panel-heading p {
+  font-size: 11px;
+  color: #8a978f;
+  margin-top: 4px;
+}
+
+.review-banner {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 13px;
+  background: #fffaf0;
+  border: 1px solid #f0e7d6;
+  border-radius: 8px;
+  padding: 15px 19px;
+  margin-bottom: 22px;
+  text-align: left;
+  color: #8b7140;
+}
+.review-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #f6ecd5;
+  color: #ba9452;
+  display: grid;
+  place-items: center;
+}
+.review-banner strong {
+  font-size: 12px;
+  font-weight: 550;
+  display: block;
+  color: #7d6945;
+}
+.review-banner small {
+  display: block;
+  font-size: 11px;
+  color: #a39375;
+  margin-top: 3px;
+}
+.review-link {
+  margin-left: auto;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 550;
+}
+
+.breakdown-tabs {
+  display: flex;
+  flex-shrink: 0;
+  padding: 3px;
+  background: #f1f5f2;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.breakdown-tabs button {
+  padding: 7px 11px;
+  color: #718176;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  font-size: 12px;
+}
+.breakdown-tabs button[aria-pressed="true"] {
+  background: #fff;
+  color: #176445;
+  box-shadow: 0 1px 4px #173d2c15;
+}

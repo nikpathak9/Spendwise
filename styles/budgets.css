@@ -1,0 +1,216 @@
+.budgets-view {
+  display: grid;
+  gap: 20px;
+}
+.budget-intro {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 26px;
+  background: var(--summary-background);
+  border: 1px solid #245344;
+  border-radius: var(--surface-radius);
+  color: #f5fff9;
+}
+.budget-intro-icon {
+  display: grid;
+  place-items: center;
+  width: 49px;
+  height: 49px;
+  border: 1px solid #ffffff20;
+  border-radius: 14px;
+  background: #ffffff0b;
+  color: #c6e8d4;
+  flex-shrink: 0;
+}
+.budget-intro > div {
+  min-width: 0;
+  flex: 1;
+}
+.budget-intro-kicker {
+  color: #b2d0bf;
+  font-size: 10px;
+  letter-spacing: 0.7px;
+}
+.budget-intro h2 {
+  margin-top: 5px;
+  color: #f5fff9;
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.6px;
+}
+.budget-intro p {
+  font-size: 12px;
+  color: #bbd8c9;
+  max-width: 540px;
+  line-height: 1.8;
+  margin-top: 7px;
+}
+.budget-intro .button {
+  flex-shrink: 0;
+  background: #ffffff0b;
+  border-color: #739c884f;
+  color: #effff5;
+  font-size: 12px;
+}
+.budget-intro .button:hover {
+  background: #ffffff18;
+}
+.budget-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 18px;
+}
+.budget-grid .budget-card {
+  text-align: left;
+  padding: 24px;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+  min-width: 0;
+}
+.budget-card:hover {
+  border-color: #a6cbb4;
+  box-shadow: 0 5px 20px #173d2910;
+}
+.budget-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 21px;
+}
+.budget-card .merchant-icon {
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+}
+.budget-card .budget-status {
+  font-size: 10px;
+  border-radius: 6px;
+  padding: 4px 8px;
+  color: #658771;
+  background: #eef6ef;
+}
+.budget-card .budget-status.near {
+  color: #9d814b;
+  background: #fbf4e4;
+}
+.budget-card .budget-status.over {
+  background: #fff0ec;
+  color: #b57462;
+}
+.budget-card h3 {
+  font-size: 15px;
+  font-weight: 650;
+  color: #385746;
+  overflow-wrap: anywhere;
+}
+.budget-amount {
+  margin: 19px 0 17px;
+}
+.budget-amount small {
+  display: block;
+  font-size: 10px;
+  color: #8c9991;
+  margin-bottom: 4px;
+}
+.budget-amount strong {
+  display: block;
+  font-family: "Manrope", sans-serif;
+  font-size: 28px;
+  letter-spacing: -0.8px;
+  color: #304d3d;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.budget-card .budget-amount > span {
+  display: block;
+  font-size: 11px;
+  color: #8c9991;
+  margin-top: 4px;
+}
+.progress {
+  height: 5px;
+  border-radius: 6px;
+  background: #eef3ef;
+  overflow: hidden;
+}
+.progress.over i {
+  background: #c67f69;
+}
+.progress.near i {
+  background: #c7aa68;
+}
+.budget-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  color: #809587;
+  margin-top: 12px;
+}
+.budget-card.is-over .budget-card-bottom {
+  color: #b57462;
+}
+.budget-card.is-near .budget-card-bottom {
+  color: #9d814b;
+}
+.budget-page-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.budget-page-actions .text-button {
+  font-size: 12px;
+}
+.budget-page-actions .text-button + .text-button {
+  color: #a2816a;
+}
+.budget-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 240px;
+  padding: 44px 24px;
+  text-align: center;
+}
+.budget-empty-state h3 {
+  font-size: 17px;
+  color: #385746;
+}
+.budget-empty-state p {
+  max-width: 430px;
+  line-height: 1.8;
+  color: #819086;
+  font-size: 13px;
+}
+@media (max-width: 700px) {
+  .budget-intro {
+    flex-wrap: wrap;
+    padding: 22px;
+    gap: 14px;
+  }
+  .budget-intro-icon {
+    display: none;
+  }
+  .budget-intro > div {
+    flex-basis: 100%;
+  }
+  .budget-intro h2 {
+    font-size: 21px;
+  }
+  .budget-grid .budget-card {
+    padding: 21px;
+  }
+  .budget-card h3 {
+    font-size: 15px;
+  }
+  .budget-card .budget-amount strong {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,9 @@
+@import "../styles/base.css";
+@import "../styles/layout.css";
+@import "../styles/workspace.css";
+@import "../styles/dashboard.css";
+@import "../styles/transactions.css";
+@import "../styles/budgets.css";
+@import "../styles/connections.css";
+@import "../styles/dialogs.css";
+@import "../styles/responsive.css";

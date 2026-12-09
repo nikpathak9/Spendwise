@@ -1,0 +1,141 @@
+/* Motion is decorative: totals and transaction rows never slide or count up. */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.landing-page) {
+    scroll-behavior: smooth;
+  }
+  .landing-page [data-reveal] {
+    /* Opacity preserves anchor geometry while a section becomes visible. */
+    transition: opacity 0.55s ease;
+  }
+  .landing-page .reveal-pending {
+    opacity: 0;
+  }
+  .landing-page .reveal-pending:target,
+  .landing-page .reveal-pending:focus-within {
+    opacity: 1;
+    transform: none;
+  }
+  .landing-hero-copy {
+    animation: spendwise-rise 0.55s ease-out backwards;
+  }
+  .landing-preview {
+    animation: spendwise-rise 0.65s 0.1s ease-out backwards;
+  }
+  .overview-view,
+  .spending-view,
+  .transactions-panel,
+  .budgets-view,
+  .af-collection,
+  .review-inbox-view,
+  .duplicate-review,
+  .connections-page {
+    animation: spendwise-fade 0.2s ease-out backwards;
+  }
+  .modal-backdrop {
+    animation: spendwise-fade 0.16s ease-out backwards;
+  }
+  .modal {
+    animation: spendwise-rise 0.2s ease-out backwards;
+  }
+  .toast {
+    animation: spendwise-fade 0.2s ease-out backwards;
+  }
+  .landing-nav nav a::after {
+    transition: transform 0.2s ease;
+  }
+  .landing-page a,
+  .app-shell .text-button,
+  .app-shell .icon-button {
+    transition:
+      color 0.18s ease,
+      background-color 0.18s ease;
+  }
+  .app-shell .nav-item {
+    transition:
+      background-color 0.18s ease,
+      color 0.18s ease,
+      transform 0.18s ease;
+  }
+  .landing-page .button,
+  .app-shell .button,
+  .app-shell .overview-funding-tile,
+  .app-shell .af-account-card,
+  .app-shell .budget-grid .budget-card,
+  .landing-features article,
+  .landing-steps li {
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      border-color 0.2s ease,
+      background-color 0.2s ease;
+  }
+  .overview-account-row,
+  .overview-recent-row,
+  .transaction-table tbody tr,
+  .spending-category-row,
+  .review-group-card {
+    transition:
+      background-color 0.18s ease,
+      border-color 0.18s ease;
+  }
+  .overview-account-row > svg,
+  .spending-category-row > svg,
+  .text-button > svg:last-child {
+    transition: transform 0.18s ease;
+  }
+  .connection-report[open] > div,
+  .connection-privacy[open] > .connection-privacy-content {
+    animation: spendwise-fade 0.2s ease-out backwards;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .app-shell .nav-item:hover {
+    transform: translateX(2px);
+  }
+  .overview-funding-tile:hover,
+  .af-account-card:hover,
+  .budget-card:hover,
+  .landing-features article:hover,
+  .landing-steps li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px #173d290d;
+    border-color: #b9d6c6;
+  }
+  .overview-account-row:hover > svg,
+  .spending-category-row:hover > svg,
+  .text-button:hover > svg:last-child {
+    transform: translateX(3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .landing-page .reveal-pending {
+    opacity: 1;
+    transform: none;
+  }
+  .app-shell .button:hover,
+  .landing-page .button:hover {
+    transform: none;
+  }
+}
+.app-shell .button:disabled,
+.landing-page .button:disabled {
+  transform: none;
+}
+@keyframes spendwise-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes spendwise-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

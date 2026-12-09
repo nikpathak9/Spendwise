@@ -1,0 +1,378 @@
+.af-detail-stats span {
+  display: block;
+  color: #75867c;
+  font-size: 12px;
+}
+.af-collection {
+  margin-bottom: 24px;
+}
+.af-section-heading,
+.af-detail-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 19px;
+}
+.af-section-index {
+  font-size: 9px;
+  letter-spacing: 1.8px;
+  font-weight: 650;
+  color: #83948a;
+}
+.af-section-heading h2 {
+  font-size: 18px;
+  margin: 5px 0;
+  letter-spacing: -0.5px;
+}
+.af-section-heading h2 > span {
+  display: inline-block;
+  margin-left: 10px;
+  border: 1px solid #dbe6de;
+  border-radius: 20px;
+  padding: 0 8px;
+  font-size: 12px;
+  color: #6d8776;
+  vertical-align: middle;
+}
+.af-section-heading p,
+.af-detail-heading p {
+  color: #7c8b82;
+  font-size: 12px;
+}
+.af-section-heading > div:last-child {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.af-account-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 18px;
+}
+.af-account-card {
+  --account-accent: #75a78d;
+  border: 1px solid #dfe8e2;
+  border-radius: var(--surface-radius);
+  background: #fff;
+  padding: 22px;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--surface-shadow);
+  display: flex;
+  flex-direction: column;
+}
+.af-account-card[data-bank*="hdfc"] {
+  --account-accent: #6684a8;
+}
+.af-account-card[data-bank*="icici"] {
+  --account-accent: #bc9177;
+}
+.af-account-card[data-bank*="sbi"] {
+  --account-accent: #6da3bb;
+}
+.af-bank-card {
+  border-top: 3px solid var(--account-accent);
+}
+.af-bank-card .af-bank-mark {
+  color: var(--account-accent);
+  background: #f2f6f4;
+}
+.af-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.af-bank-mark {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #edf5ef;
+  color: #487961;
+}
+.af-card-bank {
+  color: #73887b;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  overflow-wrap: anywhere;
+  text-transform: uppercase;
+}
+.af-card-top .icon-button {
+  margin-left: auto;
+  color: #7d9487;
+}
+.af-open-account {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  color: inherit;
+}
+.af-open-account strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -0.4px;
+  overflow-wrap: anywhere;
+}
+.af-open-account small {
+  display: block;
+  font-size: 12px;
+  color: #82958a;
+  letter-spacing: 1.5px;
+  margin-top: 5px;
+}
+.af-open-account > svg {
+  color: #779b85;
+  flex-shrink: 0;
+}
+.af-card-spend {
+  margin-top: 24px;
+  margin-bottom: 18px;
+}
+.af-upi-ids {
+  font-size: 11px;
+  color: #658875;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+.af-card-action {
+  border: 0;
+  background: none;
+  padding: 0;
+  font-size: inherit;
+  color: inherit;
+}
+.accounts-sidebar {
+  overflow-y: auto;
+}
+@media (max-height: 900px) {
+  .accounts-sidebar .privacy-card {
+    display: none;
+  }
+}
+.af-card-spend > span {
+  font-size: 11px;
+  color: #82958a;
+}
+.af-card-spend strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: 650;
+  letter-spacing: -0.9px;
+  color: #284f3d;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.af-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid #eaf0ec;
+  padding-top: 14px;
+  margin-top: auto;
+  font-size: 11px;
+  color: #789080;
+}
+.af-credit-card {
+  background: var(--summary-background);
+  color: #f4f8f5;
+  border-color: #254b3a;
+}
+.af-credit-card.af-card-tone-1 {
+  background: linear-gradient(120deg, #27344c, #435573);
+  border-color: #3e506b;
+}
+.af-credit-card.af-card-tone-2 {
+  background: linear-gradient(120deg, #3f3445, #645063);
+  border-color: #584758;
+}
+.af-credit-card .af-bank-mark {
+  background: #ffffff12;
+  color: #d8e7dd;
+}
+.af-credit-card .af-card-bank,
+.af-credit-card .af-open-account small,
+.af-credit-card .af-card-spend > span,
+.af-credit-card .af-card-foot,
+.af-credit-card .af-card-top .icon-button,
+.af-credit-card .af-open-account > svg {
+  color: #cfdfd5;
+}
+.af-credit-card .af-card-spend strong {
+  color: #f4f8f5;
+}
+.af-credit-card .af-card-foot {
+  border-color: #ffffff20;
+}
+.af-add-empty {
+  border: 1px dashed #cbdcd0;
+  border-radius: var(--surface-radius);
+  background: #fbfcfb;
+  min-height: 220px;
+  padding: 25px;
+  color: #6d8a78;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.af-add-empty > span {
+  font-size: 12px;
+}
+.af-unassigned {
+  display: flex;
+  gap: 14px;
+  width: 100%;
+  align-items: center;
+  background: #fcfaf3;
+  border: 1px solid #eee7d3;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 26px;
+  text-align: left;
+  color: #8d7b55;
+}
+.af-unassigned span {
+  flex: 1;
+}
+.af-unassigned strong,
+.af-unassigned small {
+  display: block;
+}
+.af-unassigned strong {
+  font-size: 13px;
+}
+.af-unassigned small {
+  font-size: 12px;
+  margin-top: 4px;
+}
+.af-back {
+  margin: 2px 0 22px;
+}
+.af-detail-heading h2 {
+  font-size: 25px;
+  margin: 6px 0;
+  letter-spacing: -0.8px;
+}
+.af-detail-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.af-detail-stats > div {
+  min-width: 0;
+  padding: 21px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--surface-shadow);
+}
+.af-detail-stats > div:first-child {
+  background: var(--summary-background);
+  border-color: #245344;
+}
+.af-detail-stats > div:first-child span {
+  color: #bbd8c9;
+}
+.af-detail-stats > div:first-child strong {
+  color: #f5fff9;
+}
+.af-detail-stats strong {
+  display: block;
+  color: #2e5b44;
+  margin-top: 8px;
+  font-size: 25px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.af-data-note {
+  font-size: 11px;
+  color: #7d8e82;
+  margin: 12px 0 25px;
+}
+.af-link-sources {
+  border: 1px solid var(--line);
+  padding: 16px;
+  border-radius: 8px;
+  margin: 16px 0;
+  max-height: 290px;
+  overflow: auto;
+}
+.af-link-sources legend {
+  font-size: 13px;
+  padding: 0 5px;
+  font-weight: 550;
+}
+.af-link-sources > p {
+  color: #7c8b82;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+.af-source-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+}
+.af-source-option input {
+  margin-top: 4px;
+  accent-color: #157f62;
+}
+.af-source-option strong,
+.af-source-option small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.af-source-option strong {
+  font-size: 12px;
+  font-weight: 500;
+}
+.af-source-option small {
+  font-size: 11px;
+  color: #7c8b82;
+  margin-top: 3px;
+}
+@media (max-width: 950px) {
+  .af-detail-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .af-section-heading,
+  .af-detail-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .af-account-detail .panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .af-detail-stats strong {
+    font-size: 21px;
+  }
+  .af-detail-stats {
+    gap: 10px;
+  }
+  .af-detail-stats > div {
+    padding: 16px;
+  }
+}
+.af-card-spend .af-foreign-spend {
+  display: block;
+  margin-top: 5px;
+  font-size: 16px;
+}

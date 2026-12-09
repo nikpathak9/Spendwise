@@ -1,0 +1,57 @@
+# Dependencies and generated output
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment files and local credentials (keep the safe setup template)
+.env*
+!.env.example
+.secrets/
+secrets/
+.npmrc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+credentials*.json
+client_secret*.json
+service-account*.json
+service_account*.json
+
+# Local tooling and agent instructions
+AGENTS.md
+.agents/
+.codex/
+.idea/
+.vscode/
+.vercel/
+supabase/.temp/
+supabase/.branches/
+
+# Logs, local databases, exports and scratch files
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.bak
+*.tmp
+*.swp
+*.swo
+/private/
+/exports/
+/backups/
+/preview.png
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db

@@ -1,0 +1,126 @@
+@import "./overview.css";
+.demo-banner {
+  border: 1px solid #e4e9d7;
+  background: #f3f6e9;
+  color: #738257;
+  padding: 10px 13px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+.demo-label {
+  font-size: 8px;
+  letter-spacing: 1px;
+  border: 1px solid #d4ddbb;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin-right: 8px;
+  color: #73834b;
+}
+.demo-banner button {
+  border: 0;
+  background: none;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6a7c47;
+}
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 21px;
+  gap: 10px;
+}
+.month-control {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+.month-control label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 550;
+  position: relative;
+  padding: 6px 4px;
+}
+.month-control input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  cursor: pointer;
+}
+.toolbar-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.period-note {
+  font-size: 11px;
+  margin-right: 9px;
+}
+.period-actions {
+  position: relative;
+}
+.period-actions > summary {
+  list-style: none;
+  cursor: pointer;
+}
+.period-actions > summary::-webkit-details-marker {
+  display: none;
+}
+.period-actions-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 225px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 8px 24px #183f2920;
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+  z-index: 20;
+}
+.period-actions-menu > span {
+  font-size: 12px;
+  padding: 5px 0;
+}
+.workspace-setup {
+  display: flex;
+  gap: 22px;
+  padding: 26px;
+  margin-bottom: 24px;
+  background: #eef7f1;
+}
+.workspace-setup h2 {
+  font-size: 21px;
+}
+.workspace-setup p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #62776b;
+  max-width: 630px;
+  margin: 8px 0 18px;
+}
+.setup-icon {
+  color: var(--green);
+  padding-top: 4px;
+}
+.setup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
